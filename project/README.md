@@ -7,7 +7,7 @@ This project demonstrates a simple frontend-backend setup with MySQL database.
 1. **MySQL Setup:**
    - Ensure MySQL server is running.
    - Create a database named `dbms_lab` or run the `project.sql` file to create it.
-   - Update the MySQL credentials in `server.js` (user and password).
+   - Copy `.env.example` to `.env` and update the MySQL credentials there.
 
 2. **Run the SQL script:**
    - Open MySQL command line or a MySQL client.
