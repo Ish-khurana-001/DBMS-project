@@ -11,10 +11,10 @@ app.use(express.json());
 
 // MySQL connection
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root', // Change this to your MySQL username
-    password: 'Jaisairam!1', // Change this to your MySQL password
-    database: 'dbms_lab'
+    host: process.env.DB_HOST || 'localhost',
+    user: process.env.DB_USER || 'root',
+    password: process.env.DB_PASSWORD || '',
+    database: process.env.DB_NAME || 'dbms_lab'
 });
 
 // Connect to MySQL
